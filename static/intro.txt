@@ -1,0 +1,3 @@
+This static folder we make the file to render file in ui fully.
+
+this the url => http://127.0.0.1:9000/static/intro.txt
